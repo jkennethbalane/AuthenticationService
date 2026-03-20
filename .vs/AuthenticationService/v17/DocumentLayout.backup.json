@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work Folder\\AuthenticationService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\services\\authenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\services\\authenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\controllers\\authenticatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\controllers\\authenticatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\authenticate\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\authenticate\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\services\\encryptionservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\services\\encryptionservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\authenticationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\authenticationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|d:\\work folder\\authenticationservice\\authenticationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB80917D-CE42-4986-A507-8FFBFF0B1E60}|AuthenticationService\\AuthenticationService.csproj|solutionrelative:authenticationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Repository\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Repository\\AuthRepository.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Repository\\AuthRepository.cs",
+              "RelativeToolTip": "AuthenticationService\\Repository\\AuthRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCIAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:32:49.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthModel.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Models\\AuthModel.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Models\\AuthModel.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Models\\AuthModel.cs",
+              "RelativeToolTip": "AuthenticationService\\Models\\AuthModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:18:46.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticateService.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Services\\AuthenticateService.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Services\\AuthenticateService.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Services\\AuthenticateService.cs",
+              "RelativeToolTip": "AuthenticationService\\Services\\AuthenticateService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAlwBsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:28:04.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JWTService.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Authenticate\\JWTService.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Authenticate\\JWTService.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Authenticate\\JWTService.cs",
+              "RelativeToolTip": "AuthenticationService\\Authenticate\\JWTService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAwGMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T03:16:15.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthenticationService.csproj",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\AuthenticationService.csproj",
+              "RelativeDocumentMoniker": "AuthenticationService\\AuthenticationService.csproj",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\AuthenticationService.csproj",
+              "RelativeToolTip": "AuthenticationService\\AuthenticationService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-23T10:21:18.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EncryptionServices.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Services\\EncryptionServices.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Services\\EncryptionServices.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Services\\EncryptionServices.cs",
+              "RelativeToolTip": "AuthenticationService\\Services\\EncryptionServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T06:09:35.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthenticationService\\appsettings.json",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\appsettings.json",
+              "RelativeToolTip": "AuthenticationService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-22T03:16:29.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthenticateController.cs",
+              "DocumentMoniker": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Controllers\\AuthenticateController.cs",
+              "RelativeDocumentMoniker": "AuthenticationService\\Controllers\\AuthenticateController.cs",
+              "ToolTip": "D:\\Work Folder\\AuthenticationService\\AuthenticationService\\Controllers\\AuthenticateController.cs",
+              "RelativeToolTip": "AuthenticationService\\Controllers\\AuthenticateController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T03:14:57.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
